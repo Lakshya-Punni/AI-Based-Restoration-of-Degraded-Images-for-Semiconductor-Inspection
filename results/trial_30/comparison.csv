@@ -1,0 +1,6 @@
+model,training_scope,parameters,psnr_db,ssim,lpips_alex,model_ms_cpu,end_to_end_ms_cpu,notes
+bicubic,none,0,24.1504809145,0.4661466016,0.6236753166,2.6408666648,,Interpolation timing from evaluation loop; no learned model
+range_unaware_ablation,15 procedural train images x 30 epochs,18984,25.2846368745,0.6463979041,0.5828034182,23.0209166621,25.6418166585,Warmed inference timing; same split and budget as full model
+WaferRangeRestore_range_aware,15 procedural train images x 30 epochs,19200,25.3190487433,0.6244708739,0.6006330748,20.6922166641,23.1437166609,Warmed inference timing; selected by validation PSNR
+Rahman_reference_checkpoint,pretrained reference checkpoint,5989770,26.4397067674,0.6881144298,0.4388630167,966.68,,Functional out-of-domain smoke run; forward-only reference timing
+

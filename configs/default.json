@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "scale": 2,
+  "model": {
+    "base_channels": 32,
+    "shallow_blocks": 4,
+    "deep_blocks": 4,
+    "range_aware": true,
+    "correction_scale": 0.5
+  },
+  "data": {
+    "train_noisy_dir": "data/train/NoisyLR",
+    "train_gt_dir": "data/train/GT",
+    "val_fraction": 0.1,
+    "crop_lr": 64,
+    "augment": true,
+    "num_workers": 4
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.00001,
+    "grad_clip": 1.0,
+    "amp": true
+  },
+  "loss": {
+    "charbonnier": 1.0,
+    "ssim": 0.25,
+    "laplacian": 0.15,
+    "range": 0.02
+  },
+  "output_dir": "checkpoints/default"
+}
+

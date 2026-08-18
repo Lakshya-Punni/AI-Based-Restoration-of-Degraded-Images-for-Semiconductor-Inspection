@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "images": 6,
+  "parameters": 18984,
+  "model_ms_mean": 23.02091666206252,
+  "end_to_end_ms_mean": 25.641816658511136,
+  "images_per_second_end_to_end": 38.99879689951983,
+  "timing_note": "Warm-up excluded; end-to-end includes load, transfer, model, clipping, and .npy save."
+}

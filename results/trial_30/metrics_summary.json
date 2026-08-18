@@ -1,0 +1,25 @@
+{
+  "dataset": {
+    "gt_dir": "data/synthetic/test/GT",
+    "noisy_dir": "data/synthetic/test/NoisyLR",
+    "pairs": 6,
+    "scope": "Values describe only the explicitly supplied evaluation directories."
+  },
+  "device": "cpu",
+  "lpips_status": "computed",
+  "models": {
+    "bicubic": {
+      "lpips_mean": 0.6236753165721893,
+      "model_ms_mean": 2.6408666647815457,
+      "psnr_db_mean": 24.150480914458722,
+      "ssim_mean": 0.4661466016133709
+    },
+    "range_aware_model": {
+      "lpips_mean": 0.6006330748399099,
+      "model_ms_mean": 25.68331666892239,
+      "psnr_db_mean": 25.319048743326373,
+      "ssim_mean": 0.6244708738636988
+    }
+  },
+  "runtime_note": "Model-only timing after array load; CUDA synchronized; no warm-up exclusion in this evaluation script."
+}
